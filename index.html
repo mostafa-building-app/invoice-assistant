@@ -11485,7 +11485,7 @@ async function processFile(file){
       for(var p=1;p<=pdf.numPages;p++){
         var page=await pdf.getPage(p);
         var tc=await page.getTextContent();
-        fullText+=pdfTextFromItems(tc.items)+'\n';
+        fullText+=IA.pdfTextFromItems(tc.items)+'\n';
       }
       /* render pages for preview, QR attempt, and OCR fallback */
       var pageCanvases=[];
